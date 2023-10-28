@@ -7,6 +7,6 @@ Hey there, you've just stepped into the heart of our project's knowledge hub. Th
 
 🛠️ **Extension Methods:** Dive into the world of our awesome extension methods. [Here's the list of all extension methods](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Extension-Methods)
 
-📝 **Contribute**: Feeling inspired? You can also be part of this exciting project. [https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Contributions](Learn how to contribute and make your mark.)
+📝 **Contribute**: Feeling inspired? You can also be part of this exciting project. [Learn how to contribute and make your mark.](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Contributions)
 
 
