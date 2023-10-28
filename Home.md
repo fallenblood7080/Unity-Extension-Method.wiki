@@ -5,7 +5,7 @@ Hey there, you've just stepped into the heart of our project's knowledge hub. Th
 ## What's Inside?
 🚀 **Getting Started:** If you're new here, start with our [beginner guide](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Getting-Started) to get you up and running quickly.
 
-🛠️ **Extension Methods:** Dive into the world of our awesome extension methods. 
+🛠️ **Extension Methods:** Dive into the world of our awesome extension methods. [Here's the list of all extension methods](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Extension-Methods)
 
 📝 **Contribute**: Feeling inspired? You can also be part of this exciting project. Learn how to contribute and make your mark.
 
