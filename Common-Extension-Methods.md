@@ -5,8 +5,9 @@ This class contains some commonly used methods or simply says, I am not sure in 
 ***
 
 ## Index
-[Log](#Log())
+[Log](#Log)
 
 
 ***
-### Log()
+### Log
+Write the log(string message) in the unity console. Equivalent to Debug.Log() but with some easy formatting.
