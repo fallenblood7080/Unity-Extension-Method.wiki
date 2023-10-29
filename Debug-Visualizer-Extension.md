@@ -1,5 +1,5 @@
 # DebugVisualExtension
-This class contains set of extension methods for visualizing and debugging various 2D and 3D shapes in Unity using the Unity Debug system.
+This class contains a set of extension methods for visualizing and debugging various 2D and 3D shapes in Unity using the Unity Debug system.
 ## Index
 | | ||
 |--|--|--|
@@ -7,21 +7,21 @@ This class contains set of extension methods for visualizing and debugging vario
 | [VisualizeRay](#VisualizeRay) |[DrawLineFromPoints](#DrawLineFromPoints)||
 
 ### DrawPolygon
-Draws the outline of a polygon (e.g., triangles, squares, hexagons) and circle(*even it's not a polygon😅*) in  3D space. You can specify the center, radius, orientation, color, number of vertices, and duration for which the polygon is visible.
+Draws the outline of a polygon (e.g., triangles, squares, hexagons) and circle(*even if it's not a polygon😅*) in  3D space. You can specify the center, radius, orientation, colour, number of vertices, and duration for which the polygon is visible.
 
-Draw the blue triangle for 1 seconds of 5 radius 
+Draw the blue triangle for 1 second of 5 radius 
 ```cs
 centerVector.DrawPolygon(5, Quaternion.Euler(0, 0, 0), Color.blue,3,1f);
 ```
-Draw the red hexagon for 1 seconds of 2 radius 
+Draw the red hexagon for 1 second of 2 radius 
 ```cs
 centerVector.DrawPolygon(2, Quaternion.Euler(0, 0, 0), Color.blue,5,1f);
 ```
-Draw the green circle for 1 seconds 10 radius (*well as you increase vertices circle will form, here 32 vertices enough to form circle*)
+Draw the green circle for 1 second 10 radius (*well as you increase vertices circle will form, 32 vertices are enough to form a circle*)
 ```cs
 centerVector.DrawPolygon(10, Quaternion.Euler(0, 0, 0), Color.blue,32,1f);
 ```
-(*What's the Quaternion.Euler? well its the orientation of shape in 3D space! ....
+(*What's the Quaternion.Euler? well, its the orientation of shapes in 3D space! ....
  psssh... gameobject rotation is also Quaternion*)
 
 **General Syntax**
@@ -32,12 +32,11 @@ centerVector.DrawPolygon(10, Quaternion.Euler(0, 0, 0), Color.blue,32,1f);
 |-------------|------------| -------------------------------|
 | radius      | float      |Distance from center to vertex|
 | orientation | Quaternion | Orientation of shape in 3D space |
-| color       | Color      | what's the color of your shape?|
+| color       | Color      | What's the color of your shape?|
 | vertices    | int        | no. of vertices in polygon (5-pentagon, 8- octagon... ) |
-| duration    | float      | how longer will the shape appear |
+| duration    | float      | How long will the shape appear |
 
-*Note:as you increase the vertices you will get circle*
-Certainly! Here's the documentation for each method in the requested format:
+*Note: as you increase the vertices you will get a circle*
 
 
 ### VisualizeRay (2D and 3D)
@@ -129,7 +128,7 @@ centerVector.DrawSphere(5, Quaternion.Euler(0, 0, 0), Color.cyan, 16, 0.1f);
 | Parameter   | Data Type   | Description                                   |
 |-------------|-------------|-----------------------------------------------|
 | center      | Vector3     | The center of the sphere in 3D space.       |
-| radius      | float       | The radius of the sphere, determining its size. |
+| radius      | float       | The radius of the sphere, determines its size. |
 | orientation | Quaternion  | The orientation of the sphere in 3D space.   |
 | color       | Color       | Color of the sphere's outline.              |
 | segments    | int         | The number of segments used to approximate the sphere's surface (for smoother rendering). |
