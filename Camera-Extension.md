@@ -1,193 +1,103 @@
 # CameraExtension
 Contains Extension related to Camera Stuffs
 ## Index
-|||||
-|-------------------------|--------------------------|--------------------------|---------------------------|
- [WorldToScreenPoint (2D)](#WorldToScreenPoint (2D)) | [WorldToScreenPoint (3D)](#WorldToScreenPoint (3D)) | [WorldToViewportPoint (2D)](#WorldToViewportPoint (2D) )| [WorldToViewportPoint (3D)](#WorldToViewportPoint (3D)) |
-| [ScreenToWorldPoint (3D)](#ScreenToWorldPoint (3D)) | [ScreenToWorldPoint (2D)](#ScreenToWorldPoint (2D)) | [ScreenToViewportPoint (3D)](#ScreenToViewportPoint (3D)) | [ScreenToViewportPoint (2D)](#ScreenToViewportPoint (2D)) |
-| [ViewportToScreenPoint (3D)](#ViewportToScreenPoint (3D))| [ViewportToScreenPoint (2D)](#ViewportToScreenPoint (2D))| [ViewportToWorldPoint (3D)](#ViewportToWorldPoint (3D)) | [ViewportToWorldPoint (2D)](#ViewportToWorldPoint (2D)) |
-| [ViewportToRay](#ViewportToRay)| [ScreenToRay](#ScreenToRay)|
 
+||||
+|--|--|--|
+|[WorldToScreenPoint](#WorldToScreenPoint)|[ScreenToWorldPoint](#ScreenToWorldPoint)|[WorldToViewportPoint](#WorldToViewportPoint)|
+|[ViewportToScreenPoint](#ViewportToScreenPoint)|[ScreenToRay](#ScreenToRay)|[ViewportToWorldPoint](#ViewportToWorldPoint)|
+|[ViewportToRay](#ViewportToRay)|||
 
-
-
-
-
-
-### WorldToScreenPoint (2D)
-Converts a 2D world point to a screen point based on the specified camera's perspective.
+### WorldToScreenPoint
+Converts a world point to a screen point based on the specified camera's perspective.
 
 **Example:**
 ```cs
-Vector2 worldPoint; // A 2D world point.
-Camera mainCamera; // The camera for the conversion.
-Vector2 screenPoint = worldPoint.WorldToScreenPoint(mainCamera);
-```
-
-**General Syntax (2D):**
-```cs
-<WorldPoint>.WorldToScreenPoint(Camera)
-```
-
-| Parameter   | Data Type   | Description                                   |
-|-------------|-------------|-----------------------------------------------|
-| point       | Vector2     | The 2D world point to convert.               |
-| cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector2     | Screen point in pixels.                     |
-
-### WorldToScreenPoint (3D)
-Converts a 3D world point to a screen point based on the specified camera's perspective.
-
-**Example:**
-```cs
-Vector3 worldPoint; // A 3D world point.
+Vector3 worldPoint; // A world point.
 Camera mainCamera; // The camera for the conversion.
 Vector3 screenPoint = worldPoint.WorldToScreenPoint(mainCamera);
 ```
 
-**General Syntax (3D):**
+**General Syntax:**
 ```cs
 <WorldPoint>.WorldToScreenPoint(Camera)
 ```
 
 | Parameter   | Data Type   | Description                                   |
 |-------------|-------------|-----------------------------------------------|
-| point       | Vector3     | The 3D world point to convert.               |
+| point       | Vector3/Vector2     | The world point to convert.                  |
 | cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector3     | Screen point in pixels.                     |
+| Returns     | Vector3/Vector2      | Screen point in pixels.
 
-### WorldToViewportPoint (2D)
-Converts a 2D world point to a viewport point based on the specified camera's perspective.
+### ScreenToWorldPoint
+Converts a screen point to a world point based on the specified camera's perspective.
 
 **Example:**
 ```cs
-Vector2 worldPoint; // A 2D world point.
-Camera mainCamera; // The camera for the conversion.
-Vector2 viewportPoint = worldPoint.WorldToViewportPoint(mainCamera);
-```
-
-**General Syntax (2D):**
-```cs
-<WorldPoint>.WorldToViewportPoint(Camera)
-```
-
-| Parameter   | Data Type   | Description                                   |
-|-------------|-------------|-----------------------------------------------|
-| point       | Vector2     | The 2D world point to convert.               |
-| cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector2     | Viewport point in normalized coordinates.   |
-
-### WorldToViewportPoint (3D)
-Converts a 3D world point to a viewport point based on the specified camera's perspective.
-
-**Example:**
-```cs
-Vector3 worldPoint; // A 3D world point.
-Camera mainCamera; // The camera for the conversion.
-Vector3 viewportPoint = worldPoint.WorldToViewportPoint(mainCamera);
-```
-
-**General Syntax (3D):**
-```cs
-<WorldPoint>.WorldToViewportPoint(Camera)
-```
-
-| Parameter   | Data Type   | Description                                   |
-|-------------|-------------|-----------------------------------------------|
-| point       | Vector3     | The 3D world point to convert.               |
-| cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector3     | Viewport point in normalized coordinates.   |
-
-### ScreenToWorldPoint (3D)
-Converts a 3D screen point to a world point in the 3D scene based on the specified camera's perspective.
-
-**Example:**
-```cs
-Vector3 screenPoint; // A 3D screen point.
+Vector3 screenPoint; // A screen point.
 Camera mainCamera; // The camera for the conversion.
 Vector3 worldPoint = screenPoint.ScreenToWorldPoint(mainCamera);
 ```
 
-**General Syntax (3D):**
+**General Syntax:**
 ```cs
 <ScreenPoint>.ScreenToWorldPoint(Camera)
 ```
 
 | Parameter   | Data Type   | Description                                   |
 |-------------|-------------|-----------------------------------------------|
-| point       | Vector3     | The 3D screen point to convert.              |
+| point       | Vector3/Vector2      | The screen point to convert.                 |
 | cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector3     | World point in 3D space.                    |
+| Returns     | Vector3/Vector2      | World point in 3D space.
 
-### ScreenToWorldPoint (2D)
-Converts a 2D screen point to a world point in the 2D scene based on the specified camera's perspective.
+### WorldToViewportPoint
+Converts a world point to a viewport point based on the specified camera's perspective.
 
 **Example:**
 ```cs
-Vector2 screenPoint; // A 2D screen point.
+Vector3 worldPoint; // A world point.
 Camera mainCamera; // The camera for the conversion.
-Vector2 worldPoint = screenPoint.ScreenToWorldPoint(mainCamera);
+Vector3 viewportPoint = worldPoint.WorldToViewportPoint(mainCamera);
 ```
 
-**General Syntax (2D):**
+**General Syntax:**
 ```cs
-<ScreenPoint>.ScreenToWorldPoint(Camera)
+<WorldPoint>.WorldToViewportPoint(Camera)
 ```
 
 | Parameter   | Data Type   | Description                                   |
 |-------------|-------------|-----------------------------------------------|
-| point       | Vector2     | The 2D screen point to convert.              |
+| point       | Vector3/Vector2     | The world point to convert.                  |
 | cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector2     | World point in 2D space.                    |
+| Returns     | Vector3/Vector2      | Viewport point in normalized coordinates.
 
-### ScreenToViewportPoint (3D)
-Converts a 3D screen point to a viewport point in normalized coordinates based on the specified camera's perspective.
+### ViewportToScreenPoint
+Converts a viewport point to a screen point based on the specified camera's perspective.
 
 **Example:**
 ```cs
-Vector3 screenPoint; // A 3D screen point.
+Vector3 viewportPoint; // A viewport point.
 Camera mainCamera; // The camera for the conversion.
-Vector3 viewportPoint = screenPoint.ScreenToViewportPoint(mainCamera);
+Vector3 screenPoint = viewportPoint.ViewportToScreenPoint(mainCamera);
 ```
 
-**General Syntax (3D):**
+**General Syntax:**
 ```cs
-<ScreenPoint>.ScreenToViewportPoint(Camera)
+<ViewportPoint>.ViewportToScreenPoint(Camera)
 ```
 
 | Parameter   | Data Type   | Description                                   |
 |-------------|-------------|-----------------------------------------------|
-| point       | Vector3     | The 3D screen point to convert.              |
+| point       | Vector3/Vector2 | The viewport point to convert.               |
 | cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector3     | Viewport point in normalized coordinates.   |
-
-### ScreenToViewportPoint (2D)
-Converts a 2D screen point to a viewport point in normalized coordinates based on the specified camera's perspective.
-
-**Example:**
-```cs
-Vector2 screenPoint; // A 2D screen point.
-Camera mainCamera; // The camera for the conversion.
-Vector2 viewportPoint = screenPoint.ScreenToViewportPoint(mainCamera);
-```
-
-**General Syntax (2D):**
-```cs
-<ScreenPoint>.ScreenToViewportPoint(Camera)
-```
-
-| Parameter   | Data Type   | Description                                   |
-|-------------|-------------|-----------------------------------------------|
-| point       | Vector2     | The 2D screen point to convert.              |
-| cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector2     | Viewport point in normalized coordinates.   |
+| Returns     | Vector3/Vector2 | Screen point in pixels.
 
 ### ScreenToRay
-Creates a Ray originating from the specified screen point based on the specified camera's perspective.
+Creates a ray from a screen point based on the specified camera's perspective.
 
 **Example:**
 ```cs
-Vector3 screenPoint; // A 3D screen point.
+Vector3 screenPoint; // A screen point.
 Camera mainCamera; // The camera for the Ray creation.
 Ray ray = screenPoint.ScreenToRay(mainCamera);
 ```
@@ -201,100 +111,35 @@ Ray ray = screenPoint.ScreenToRay(mainCamera);
 |-------------|-------------|-----------------------------------------------|
 | point       | Vector3     | The screen point to originate the Ray.       |
 | cam         | Camera      | The Camera used for the Ray creation.       |
-| Returns     | Ray
+| Returns     | Ray         | Ray originating from the screen point.
 
-         | Ray originating from the screen point.     |
-
-### ViewportToScreenPoint (3D)
-Converts a 3D viewport point in normalized coordinates to a screen point in pixels based on the specified camera's perspective.
+### ViewportToWorldPoint
+Converts a viewport point to a world point based on the specified camera's perspective.
 
 **Example:**
 ```cs
-Vector3 viewportPoint; // A 3D viewport point.
-Camera mainCamera; // The camera for the conversion.
-Vector3 screenPoint = viewportPoint.ViewportToScreenPoint(mainCamera);
-```
-
-**General Syntax (3D):**
-```cs
-<ViewportPoint>.ViewportToScreenPoint(Camera)
-```
-
-| Parameter   | Data Type   | Description                                   |
-|-------------|-------------|-----------------------------------------------|
-| point       | Vector3     | The 3D viewport point to convert.            |
-| cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector3     | Screen point in pixels.                     |
-
-### ViewportToScreenPoint (2D)
-Converts a 2D viewport point in normalized coordinates to a screen point in pixels based on the specified camera's perspective.
-
-**Example:**
-```cs
-Vector2 viewportPoint; // A 2D viewport point.
-Camera mainCamera; // The camera for the conversion.
-Vector2 screenPoint = viewportPoint.ViewportToScreenPoint(mainCamera);
-```
-
-**General Syntax (2D):**
-```cs
-<ViewportPoint>.ViewportToScreenPoint(Camera)
-```
-
-| Parameter   | Data Type   | Description                                   |
-|-------------|-------------|-----------------------------------------------|
-| point       | Vector2     | The 2D viewport point to convert.            |
-| cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector2     | Screen point in pixels.                     |
-
-### ViewportToWorldPoint (3D)
-Converts a 3D viewport point in normalized coordinates to a world point in the 3D scene based on the specified camera's perspective.
-
-**Example:**
-```cs
-Vector3 viewportPoint; // A 3D viewport point.
+Vector3 viewportPoint; // A viewport point.
 Camera mainCamera; // The camera for the conversion.
 Vector3 worldPoint = viewportPoint.ViewportToWorldPoint(mainCamera);
 ```
 
-**General Syntax (3D):**
+**General Syntax:**
 ```cs
 <ViewportPoint>.ViewportToWorldPoint(Camera)
 ```
 
 | Parameter   | Data Type   | Description                                   |
 |-------------|-------------|-----------------------------------------------|
-| point       | Vector3     | The 3D viewport point to convert.            |
+| point       | Vector3/Vector2 | The viewport point to convert.               |
 | cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector3     | World point in 3D space.                    |
-
-### ViewportToWorldPoint (2D)
-Converts a 2D viewport point in normalized coordinates to a world point in the 2D scene based on the specified camera's perspective.
-
-**Example:**
-```cs
-Vector2 viewportPoint; // A 2D viewport point.
-Camera mainCamera; // The camera for the conversion.
-Vector2 worldPoint = viewportPoint.ViewportToWorldPoint(mainCamera);
-```
-
-**General Syntax (2D):**
-```cs
-<ViewportPoint>.ViewportToWorldPoint(Camera)
-```
-
-| Parameter   | Data Type   | Description                                   |
-|-------------|-------------|-----------------------------------------------|
-| point       | Vector2     | The 2D viewport point to convert.            |
-| cam         | Camera      | The Camera used for the conversion.         |
-| Returns     | Vector2     | World point in 2D space.                    |
+| Returns     | Vector3/Vector2 | World point in 3D space.
 
 ### ViewportToRay
-Creates a Ray originating from the specified viewport point in normalized coordinates based on the specified camera's perspective.
+Creates a ray from a viewport point based on the specified camera's perspective.
 
 **Example:**
 ```cs
-Vector3 viewportPoint; // A 3D viewport point.
+Vector3 viewportPoint; // A viewport point.
 Camera mainCamera; // The camera for the Ray creation.
 Ray ray = viewportPoint.ViewportToRay(mainCamera);
 ```
@@ -308,4 +153,4 @@ Ray ray = viewportPoint.ViewportToRay(mainCamera);
 |-------------|-------------|-----------------------------------------------|
 | point       | Vector3     | The viewport point to originate the Ray.     |
 | cam         | Camera      | The Camera used for the Ray creation.       |
-| Returns     | Ray         | Ray originating from the viewport point.   |
+| Returns     | Ray         | Ray originating from the viewport point.
