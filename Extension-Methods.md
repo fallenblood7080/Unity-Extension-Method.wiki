@@ -1,6 +1,6 @@
 # Extension Methods List
 
-* Common Extension
+* [Common Extension](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Common-Extension-Methods)
 * Debug Visualizer Extension
 * Camera Extension
 * Physics Extension
