@@ -3,8 +3,36 @@ This class contains a set of extension methods for visualizing and debugging var
 ## Index
 | | ||
 |--|--|--|
-|[DrawPolygon](#DrawPolygon)|[DrawLineTo](#DrawLineTo)|[DrawSphere](#DrawSphere)|
-| [VisualizeRay](#VisualizeRay) |[DrawLineFromPoints](#DrawLineFromPoints)||
+|[Log](#Log)|[DrawPolygon](#DrawPolygon)|[DrawLineTo](#DrawLineTo)|
+|[DrawSphere](#DrawSphere)| [VisualizeRay](#VisualizeRay) |[DrawLineFromPoints](#DrawLineFromPoints)|
+
+### Log
+Write the log(string message) in the unity console. Equivalent to Debug.Log() but with some easy formatting. It's the extension of string data type.
+Useful when you need to quickly want to print some msg in different color or size.
+```cs
+"SomeWeirdMsg".Log();
+```
+![SomeWeirdMsg_InConsole](https://github.com/fallenblood7080/Unity-Extension-Method/blob/master/Assets/Extensions/Extension%20Example/Asset_Example/log/log1.jpg)
+```cs
+"ScaryRedText".Log(logColorCode: "ff0000")
+```
+![ScaryRedText_InConsole](https://github.com/fallenblood7080/Unity-Extension-Method/blob/master/Assets/Extensions/Extension%20Example/Asset_Example/log/log2.jpg)
+```cs
+"ScaryBigRedText".Log(logColorCode: "ff0000",fontsize:28)
+```
+![ScaryBigRedText_InConsole](https://github.com/fallenblood7080/Unity-Extension-Method/blob/master/Assets/Extensions/Extension%20Example/Asset_Example/log/log3.jpg)
+
+**General Syntax:**
+```cs
+<YourSomeStringMessage>.Log([color],[fontsize]);
+```
+|Parameter| Datatype| Desc |
+|--|--| --|
+| logColorCode| string|Color code in hexdecimal value|
+| fontSize | int | how big or small you want to msg to be |
+
+
+*Note: Log only work on string object whereas `Debug.Log()` can work on any object, so to print int or float values first convert them into string by using `ToString()` method.*
 
 ### DrawPolygon
 Draws the outline of a polygon (e.g., triangles, squares, hexagons) and circle(*even if it's not a polygon😅*) in  3D space. You can specify the center, radius, orientation, colour, number of vertices, and duration for which the polygon is visible.
