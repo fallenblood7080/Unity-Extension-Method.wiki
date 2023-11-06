@@ -1,4 +1,4 @@
-# DebugVisualExtension
+# DebugUtilityExtension
 This class contains a set of extension methods for visualizing and debugging various 2D and 3D shapes in Unity using the Unity Debug system.
 ## Index
 | | ||
