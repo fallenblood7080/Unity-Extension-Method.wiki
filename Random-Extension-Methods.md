@@ -1,6 +1,5 @@
 # RandomExtensions
-
-This class contains some commonly used methods or simply says, I am not sure in which category I should put them. Well, it will contain some general methods of **unity** and **c-sharp**.
+Contains Extension related to generated Random Data
 ***
 ## Index
 * [GetRandomItems](#GetRandomItems)
@@ -8,7 +7,7 @@ This class contains some commonly used methods or simply says, I am not sure in 
 ***
 
 ### GetRandomItems
-This feature comes in handy when you need to retrieve one or more unique random items from a list/array. **For instance, think of a scenario where you open a lucky chest and it rewards you with two or more random items.**
+This feature comes in handy when retrieving one or more unique random items from a list/array. **For instance, think of a scenario where you open a lucky chest and it rewards you with two or more random items.**
 
 Here's an example of how you can use the `GetRandomItems` method with a string type, but keep in mind that you can customize it for your specific data types:
 ```cs
