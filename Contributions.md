@@ -14,7 +14,6 @@ Got a hot new extension method up your sleeve? Here's how to bring it to the par
 
 - **Talk to Us**: Don't be shy—leave some sweet comments in your code. Explain what your method does, what it needs, and what it gives back.
 
-- **Show It Off**: Sharing is caring! Throw in some examples of how your method can rock someone's world.
 
 - **Give It a Spin**: Test it like it's a rocket ship. We want to make sure it works as smooth as butter. If you're feeling extra fancy, write some tests to prove it.
 
