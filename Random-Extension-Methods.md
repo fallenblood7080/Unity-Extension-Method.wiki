@@ -59,7 +59,7 @@ T[] <RandomArray> = <Array>.GetRandomItems(count);
 ### GetRandomPointInCircle
 Gives a random 2D point within a circular area defined by a center and radius.
 
-The following code gives a random point in 5 unit circle!
+The following code gives a random point in a 5-unit circle!
 ```cs
 Vector2 randomPoint = centerPointInVector2.GetRandomPointInCircle(5f);
 ```
@@ -75,10 +75,11 @@ Vector2 <randomVector2Name> = <Vector2>.GetRandomInCircle(radius);
 |--|--|
 | Vector2 | return the random Vector2 inside circle of given radius|
 
+***
 ### GetRandomPointInSphere
-Gives a random 3D point within a sphere of given radius.
+Gives a random 3D point within a sphere of a given radius.
 
-The following code gives a random point in 5 unit sphere!
+The following code gives a random point in5-unit sphere!
 ```cs
 Vector3 randomPoint = centerPointInVector3.GetRandomPointInSphere(5f);
 ```
