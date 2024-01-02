@@ -6,4 +6,4 @@
 * Physics Extension
 * Physics2D Extension
 * Vectors Extension
-* Audio Extension
+* [Audio Extension](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/AudioExtension)
