@@ -2,6 +2,7 @@
 ### Extension Related to Unity's built-in Audio System
 
 ## Index
+* [PlayFadeIn](#PlayFadeIn)
 
 ## PlayFadeIn
 
