@@ -13,7 +13,7 @@ float fadeDur = 2;
 float targetVol = 1;
 myAudioSource.PlayFadeIn(fadeDur, EaseType.EaseIn, targetVol, ()=>{
     //This part executes when the audio fade-in is complete!
-})
+});
 ```
 **General Syntax**
 ```cs
