@@ -1,7 +1,7 @@
 # Audio Extension
 ## Extension Related to Unity's built-in Audio System
 
-#### *Note: Following Extension method depends on [EasingExtension]()*
+#### *Note: The following Extension method depends on [EasingExtension](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Easing-Extension)
 
 ## Index
 - [PlayFadeIn](#playfadein)
