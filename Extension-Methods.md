@@ -8,3 +8,4 @@
 * Physics Extension
 * Physics2D Extension
 * Vectors Extension
+* [VideoPlayer Extension](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Videoplayer-Extensions)
