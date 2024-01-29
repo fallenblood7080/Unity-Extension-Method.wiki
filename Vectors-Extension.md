@@ -1,12 +1,12 @@
 # VectorsExtension Class
 
 ## Index
-- [NearestPointOnAxis (Vector3)](#NearestPointOnAxis (Vector3))
-- [NearestPointOnAxis (Vector2)](#NearestPointOnAxis (Vector2))
-- [NearestPointOnLine (Vector3)](#NearestPointOnLine (Vector3))
-- [NearestPointOnLine (Vector2)](#NearestPointOnLine (Vector2))
-- [GetClosestVectorFrom (Vector2)](#GetClosestVectorFrom (Vector2))
-- [GetClosestVectorFrom (Vector3)](#GetClosestVectorFrom (Vector3))
+- [NearestPointOnAxis (Vector3)](#NearestPointOnAxis-Vector3)
+- [NearestPointOnAxis (Vector2)](#NearestPointOnAxis-Vector2)
+- [NearestPointOnLine (Vector3)](#NearestPointOnLine-Vector3)
+- [NearestPointOnLine (Vector2)](#NearestPointOnLine-Vector2)
+- [GetClosestVectorFrom (Vector2)](#GetClosestVectorFrom-Vector2)
+- [GetClosestVectorFrom (Vector3)](#GetClosestVectorFrom-Vector3)
 
 ## NearestPointOnAxis (Vector3)
 
