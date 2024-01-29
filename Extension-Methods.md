@@ -7,5 +7,5 @@
 * [Camera Extension](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Camera-Extension)
 * Physics Extension
 * Physics2D Extension
-* Vectors Extension
+* [Vectors Extension](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Vectors-Extension)
 * [VideoPlayer Extension](https://github.com/fallenblood7080/Unity-Extension-Method/wiki/Videoplayer-Extensions)
