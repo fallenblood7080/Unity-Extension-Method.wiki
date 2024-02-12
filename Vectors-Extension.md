@@ -164,9 +164,7 @@ Vector2 result = lineDirection.NearestPointOnLine(point, pointOnLine, isNormaliz
 
 | Parameter      | Data Type | Description                                               |
 | -------------- | --------- | --------------------------------------------------------- |
-| lineDirection  | Vector2  
-
- | The direction vector of the line.                         |
+| lineDirection  | Vector2  | The direction vector of the line.                         |
 | point          | Vector2   | The 2D point for which you want to find the nearest point on the line. |
 | pointOnLine    | Vector2   | A point on the line used as a reference for calculations.  |
 | isNormalized   | bool      | Indicates whether the `lineDirection` vector is already normalized. Default is `false`. |
